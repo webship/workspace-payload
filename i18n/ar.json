@@ -1,0 +1,14 @@
+{
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-content` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs a Payload CLI command in it (migrate:status, generate:types),": "\"` يشغّل أمرًا من Payload CLI فيه (migrate:status، generate:types)،",
+  "` says what the app is; `--run \"": "` يبيّن ماهية التطبيق؛ و`--run \"",
+  "` sets up webship-js with the Payload step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Payload؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-payload-project.sh": "`bash cmd-payload-project.sh",
+  "`bash cmd-tools-payload-cli.sh": "`bash cmd-tools-payload-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "| accounts add|cancel|list|installed | seed | sample (see the head of this file).": "| accounts add|cancel|list|installed | seed | sample (انظر رأس هذا الملف).",
+  "config needs the address of the site, with no path: config https://": "يحتاج config إلى عنوان الموقع، بلا مسار: config https://",
+  "in a container like every other project (a generic DDEV project, Node.js 24 in the web image, the Next.js server in production as a daemon), its admin at https://": "في حاوية مثل أي مشروع آخر (مشروع DDEV من النوع generic، وNode.js 24 في صورة الويب، وخادم Next.js في وضع الإنتاج كعملية خلفية)، ولوحة إدارته على https://",
+  "Verbs: config": "الأفعال: config",
+  "Payload": "Payload"
+}
