@@ -1,0 +1,13 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` runs a Payload CLI command in it (migrate:status, generate:types),",
+  "` says what the app is; `--run \"",
+  "` sets up webship-js with the Payload step pack; `--run` runs the suite.",
+  "`bash cmd-payload-project.sh",
+  "`bash cmd-tools-payload-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "| accounts add|cancel|list|installed | seed | sample (see the head of this file).",
+  "config needs the address of the site, with no path: config https://",
+  "in a container like every other project (a generic DDEV project, Node.js 24 in the web image, the Next.js server in production as a daemon), its admin at https://",
+  "Verbs: config"
+]
