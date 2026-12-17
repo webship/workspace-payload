@@ -1,5 +1,9 @@
 # @webship.co/workspace-payload
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-payload) · [GitHub](https://github.com/webship/workspace-payload) · [Issues](https://github.com/webship/workspace-payload/issues) · [Releases](https://github.com/webship/workspace-payload/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/payload) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Payload for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Payload app in a container (made with the official installer, `create-payload-app`, from
 the official website template or the blank one, on PostgreSQL, with roles for its accounts and the
@@ -17,7 +21,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the way the Next.js and Strapi plugins run theirs: a generic project, Node.js in the web image, the
 server as a daemon.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate payload --with-needs                    
 bash core/scripts/plugins.sh --install payload                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure payload                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require payload --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -98,6 +104,17 @@ plugin keeps the shape of the reference and changes only this:
 No cloud account, no paid service and no licence key: the installer runs with no coding-agent skill
 and no git repository, and nothing of the vendor's hosting is used. Telemetry is off (`telemetry: false`
 in the app, `NEXT_TELEMETRY_DISABLED=1` in the container).
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Payload (the build makes them with its own tools).
+
+| User | Role in Payload | What they can do |
+| --- | --- | --- |
+| `administrator` | roles: administrator (template field) | Every collection, users |
+| `editor` | roles: editor (template field) | Content collections only |
+
+Roles as Payload documents them: https://payloadcms.com/docs/access-control/overview
 
 ## The commands
 
